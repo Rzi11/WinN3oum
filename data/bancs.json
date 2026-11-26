@@ -1,15 +1,56 @@
 {
- "generated": "2026-11-24T14:12:46Z",
+ "generated": "2026-11-26T13:04:23Z",
  "version": "v0.8",
  "horizon_jours": 8,
- "actifs": [],
- "termines": [
+ "actifs": [
   {
-   "id": 1,
-   "nom": "Zone n°1 · méduses repérées au large d'Hammamet le 04/10",
-   "fin": "2026-11-02",
-   "raison": "trop dispersé : on ne peut plus dire où il est"
-  },
+   "id": 12,
+   "nom": "Zone n°12 · méduses chou-fleur repérées en pleine mer le 25/11",
+   "espece": "méduses chou-fleur",
+   "ne": "2026-11-25",
+   "vu_pres": "en pleine mer",
+   "source": "iNaturalist",
+   "age_jours": 0,
+   "force": 0.782,
+   "confirmations": 0,
+   "contradictions": 0,
+   "dernier_vu": "2026-11-25",
+   "position": {
+    "lat": 38.048,
+    "lon": 12.429,
+    "lieu": "en pleine mer"
+   },
+   "etalement_km": 3.3,
+   "distance_djerba_km": 492,
+   "tendance": "nouveau",
+   "cap": "reste",
+   "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
+   "arrivees": [],
+   "trace": [
+    {
+     "date": "2026-11-26",
+     "lat": 38.048,
+     "lon": 12.429,
+     "etalement": 3.3
+    }
+   ],
+   "prevision": [
+    {
+     "date": "2026-11-26",
+     "lat": 38.014,
+     "lon": 12.454,
+     "etalement": 4.5
+    },
+    {
+     "date": "2026-11-27",
+     "lat": 38.054,
+     "lon": 12.474,
+     "etalement": 4.3
+    }
+   ]
+  }
+ ],
+ "termines": [
   {
    "id": 5,
    "nom": "Zone n°5 · pélagies repérées près de Malte le 31/10",
