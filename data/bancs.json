@@ -1,51 +1,75 @@
 {
- "generated": "2026-11-27T13:01:50Z",
+ "generated": "2026-11-28T12:15:26Z",
  "version": "v0.8",
  "horizon_jours": 8,
  "actifs": [
   {
-   "id": 12,
-   "nom": "Zone n°12 · méduses chou-fleur repérées en pleine mer le 25/11",
+   "id": 13,
+   "nom": "Zone n°13 · méduses chou-fleur repérées au large de sud de la Sicile le 27/11",
    "espece": "méduses chou-fleur",
-   "ne": "2026-11-25",
-   "vu_pres": "en pleine mer",
+   "ne": "2026-11-27",
+   "vu_pres": "au large de sud de la Sicile",
    "source": "iNaturalist",
-   "age_jours": 1,
-   "force": 0.738,
+   "age_jours": 0,
+   "force": 0.778,
    "confirmations": 0,
    "contradictions": 0,
-   "dernier_vu": "2026-11-25",
+   "dernier_vu": "2026-11-27",
    "position": {
-    "lat": 38.036,
-    "lon": 12.458,
-    "lieu": "en pleine mer"
+    "lat": 37.177,
+    "lon": 13.557,
+    "lieu": "au large de sud de la Sicile"
    },
-   "etalement_km": 4.9,
-   "distance_djerba_km": 492,
-   "tendance": "stable",
-   "cap": "reste",
-   "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
+   "etalement_km": 4.6,
+   "distance_djerba_km": 445,
+   "tendance": "nouveau",
+   "cap": "rapproche",
+   "message": "Se dirige vers Djerba, sans arriver sur nos plages dans les simulations à 8 jours.",
    "arrivees": [],
    "trace": [
     {
-     "date": "2026-11-26",
-     "lat": 38.048,
-     "lon": 12.429,
-     "etalement": 3.3
-    },
-    {
-     "date": "2026-11-27",
-     "lat": 38.036,
-     "lon": 12.458,
-     "etalement": 4.9
+     "date": "2026-11-28",
+     "lat": 37.177,
+     "lon": 13.557,
+     "etalement": 4.6
     }
    ],
    "prevision": [
     {
-     "date": "2026-11-27",
-     "lat": 38.06,
-     "lon": 12.444,
-     "etalement": 4.5
+     "date": "2026-11-28",
+     "lat": 37.093,
+     "lon": 13.629,
+     "etalement": 7.6
+    },
+    {
+     "date": "2026-11-29",
+     "lat": 36.937,
+     "lon": 13.845,
+     "etalement": 24.9
+    },
+    {
+     "date": "2026-11-30",
+     "lat": 36.817,
+     "lon": 14.001,
+     "etalement": 42.7
+    },
+    {
+     "date": "2026-12-01",
+     "lat": 36.767,
+     "lon": 14.075,
+     "etalement": 50.6
+    },
+    {
+     "date": "2026-12-02",
+     "lat": 36.752,
+     "lon": 13.979,
+     "etalement": 50.5
+    },
+    {
+     "date": "2026-12-03",
+     "lat": 36.712,
+     "lon": 13.973,
+     "etalement": 51.6
     }
    ]
   }
@@ -91,6 +115,12 @@
    "id": 6,
    "nom": "Zone n°6 · pélagies repérées au large de sud de la Sicile le 03/11",
    "fin": "2026-11-20",
+   "raison": "arrivé à la côte ou sorti de la zone (en pleine mer)"
+  },
+  {
+   "id": 12,
+   "nom": "Zone n°12 · méduses chou-fleur repérées en pleine mer le 25/11",
+   "fin": "2026-11-28",
    "raison": "arrivé à la côte ou sorti de la zone (en pleine mer)"
   }
  ],
