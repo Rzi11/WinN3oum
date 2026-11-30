@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:28:22Z",
+ "generated": "2026-11-30T14:18:28Z",
  "version": "v0.8",
  "horizon_jours": 8,
  "actifs": [
@@ -10,21 +10,21 @@
    "ne": "2026-11-27",
    "vu_pres": "au large de sud de la Sicile",
    "source": "iNaturalist",
-   "age_jours": 1,
-   "force": 0.734,
+   "age_jours": 2,
+   "force": 0.693,
    "confirmations": 0,
    "contradictions": 0,
    "dernier_vu": "2026-11-27",
    "position": {
-    "lat": 37.022,
-    "lon": 13.742,
-    "lieu": "au large de sud de la Sicile"
+    "lat": 36.878,
+    "lon": 13.962,
+    "lieu": "près de sud de la Sicile"
    },
-   "etalement_km": 14.7,
-   "distance_djerba_km": 441,
+   "etalement_km": 35.0,
+   "distance_djerba_km": 440,
    "tendance": "stable",
-   "cap": "rapproche",
-   "message": "Se dirige vers Djerba, sans arriver sur nos plages dans les simulations à 8 jours.",
+   "cap": "reste",
+   "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
    "arrivees": [],
    "trace": [
     {
@@ -38,49 +38,43 @@
      "lat": 37.022,
      "lon": 13.742,
      "etalement": 14.7
+    },
+    {
+     "date": "2026-11-30",
+     "lat": 36.878,
+     "lon": 13.962,
+     "etalement": 35.0
     }
    ],
    "prevision": [
     {
-     "date": "2026-11-29",
-     "lat": 36.938,
-     "lon": 13.845,
-     "etalement": 25.0
-    },
-    {
      "date": "2026-11-30",
-     "lat": 36.831,
-     "lon": 13.998,
-     "etalement": 43.2
+     "lat": 36.827,
+     "lon": 14.056,
+     "etalement": 41.5
     },
     {
      "date": "2026-12-01",
-     "lat": 36.78,
-     "lon": 14.074,
-     "etalement": 52.6
+     "lat": 36.749,
+     "lon": 14.224,
+     "etalement": 44.6
     },
     {
      "date": "2026-12-02",
-     "lat": 36.759,
-     "lon": 14.001,
-     "etalement": 53.9
+     "lat": 36.65,
+     "lon": 14.271,
+     "etalement": 38.0
     },
     {
      "date": "2026-12-03",
-     "lat": 36.721,
-     "lon": 13.982,
-     "etalement": 54.9
+     "lat": 36.54,
+     "lon": 14.295,
+     "etalement": 35.7
     }
    ]
   }
  ],
  "termines": [
-  {
-   "id": 5,
-   "nom": "Zone n°5 · pélagies repérées près de Malte le 31/10",
-   "fin": "2026-11-09",
-   "raison": "arrivé à la côte ou sorti de la zone (en pleine mer)"
-  },
   {
    "id": 4,
    "nom": "Zone n°4 · méduses chou-fleur repérées près d'Hammamet le 26/10",
