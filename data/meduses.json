@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:52:02Z",
+ "generated": "2026-12-03T02:58:33Z",
  "version": "v0.8",
  "mode": "derive",
  "calibration": null,
@@ -25,9 +25,9 @@
   "observations": 2
  },
  "days": [
-  "2026-12-01",
-  "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05"
  ],
  "beaches": {
   "rmel": {
@@ -38,85 +38,85 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "level": "Faible",
      "risk": 0.16,
      "why": [
       "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "plage qui piège les méduses"
+      "plage qui piège les méduses",
+      "hors saison"
      ],
      "observe": null,
      "transport": [
       "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "plage qui retient ce qui flotte"
+      "plage qui retient ce qui flotte",
+      "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.93,
+      "drift": 0.99,
       "obs": 0.0,
-      "wind_past": 0.36,
-      "calm": 0.64,
+      "wind_past": 0.38,
+      "calm": 0.62,
       "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 60.1,
+      "habitat": 0.8,
+      "arrivals": 108.6,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (10.6)",
+      "drift_ref": "comparé à sa médiane (11.0)",
       "exposure": 1.2,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 6,
-      "moon_age": 21.5,
+      "wind_kmh": 17,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 20.2,
-       "chl": 0.191,
-       "sal": 38.52,
-       "mld": 6.5
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.15,
-     "why": [
-      "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "plage qui piège les méduses"
-     ],
-     "observe": null,
-     "transport": [
-      "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "plage qui retient ce qui flotte"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.83,
-      "obs": 0.0,
-      "wind_past": 0.33,
-      "calm": 0.67,
-      "news": 0.0,
-      "habitat": 0.82,
-      "arrivals": 39.1,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (10.6)",
-      "exposure": 1.2,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 10,
-      "moon_age": 22.5,
-      "habitat_detail": {
-       "sst": 19.9,
-       "chl": 0.173,
+       "sst": 19.6,
+       "chl": 0.156,
        "sal": 38.53,
        "mld": 6.4
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
+     "level": "Faible",
+     "risk": 0.13,
+     "why": [
+      "courant et vent poussent vers la plage",
+      "plage qui piège les méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "courant et vent poussent vers la plage",
+      "plage qui retient ce qui flotte",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.64,
+      "obs": 0.0,
+      "wind_past": 0.52,
+      "calm": 0.48,
+      "news": 0.0,
+      "habitat": 0.77,
+      "arrivals": 23.6,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (11.0)",
+      "exposure": 1.2,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 12,
+      "moon_age": 24.5,
+      "habitat_detail": {
+       "sst": 19.2,
+       "chl": 0.143,
+       "sal": 38.54,
+       "mld": 6.4
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
      "level": "Faible",
      "risk": 0.12,
      "why": [
@@ -132,23 +132,23 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.45,
+      "drift": 0.49,
       "obs": 0.0,
-      "wind_past": 0.4,
-      "calm": 0.6,
+      "wind_past": 0.66,
+      "calm": 0.34,
       "news": 0.0,
-      "habitat": 0.79,
-      "arrivals": 13.2,
+      "habitat": 0.74,
+      "arrivals": 15.7,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (10.6)",
+      "drift_ref": "comparé à sa médiane (11.0)",
       "exposure": 1.2,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 16,
-      "moon_age": 23.5,
+      "wind_kmh": 6,
+      "moon_age": 25.5,
       "habitat_detail": {
-       "sst": 19.5,
-       "chl": 0.158,
+       "sst": 18.9,
+       "chl": 0.132,
        "sal": 38.54,
        "mld": 6.4
       }
@@ -170,271 +170,7 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
-     "level": "Faible",
-     "risk": 0.08,
-     "why": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.85,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.0)",
-      "exposure": 1.1,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.0,
-       "chl": 0.184,
-       "sal": 38.43,
-       "mld": 9.7
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.08,
-     "why": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.0)",
-      "exposure": 1.1,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 23,
-      "moon_age": 22.5,
-      "habitat_detail": {
-       "sst": 20.6,
-       "chl": 0.17,
-       "sal": 38.44,
-       "mld": 9.7
-      }
-     }
-    },
-    {
      "date": "2026-12-03",
-     "level": "Faible",
-     "risk": 0.08,
-     "why": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.0)",
-      "exposure": 1.1,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
-      "habitat_detail": {
-       "sst": 20.3,
-       "chl": 0.156,
-       "sal": 38.44,
-       "mld": 9.7
-      }
-     }
-    }
-   ],
-   "species": [
-    {
-     "name": "Pélagie (Pelagia noctiluca)",
-     "sting": "forte"
-    }
-   ]
-  },
-  "jazira": {
-   "name": "El Jazira",
-   "exposure": {
-    "opening": 0.17,
-    "depth5km": 9.9
-   },
-   "days": [
-    {
-     "date": "2026-12-01",
-     "level": "Faible",
-     "risk": 0.08,
-     "why": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.85,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.0)",
-      "exposure": 1.11,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.0,
-       "chl": 0.184,
-       "sal": 38.43,
-       "mld": 9.7
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.08,
-     "why": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.0)",
-      "exposure": 1.11,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 23,
-      "moon_age": 22.5,
-      "habitat_detail": {
-       "sst": 20.6,
-       "chl": 0.17,
-       "sal": 38.44,
-       "mld": 9.7
-      }
-     }
-    },
-    {
-     "date": "2026-12-03",
-     "level": "Faible",
-     "risk": 0.08,
-     "why": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.0)",
-      "exposure": 1.11,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
-      "habitat_detail": {
-       "sst": 20.3,
-       "chl": 0.156,
-       "sal": 38.44,
-       "mld": 9.7
-      }
-     }
-    }
-   ],
-   "species": [
-    {
-     "name": "Pélagie (Pelagia noctiluca)",
-     "sting": "forte"
-    }
-   ]
-  },
-  "mahrez": {
-   "name": "Sunset",
-   "exposure": {
-    "opening": 0.31,
-    "depth5km": 9.9
-   },
-   "days": [
-    {
-     "date": "2026-12-01",
      "level": "Faible",
      "risk": 0.13,
      "why": [
@@ -450,162 +186,30 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.9,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.85,
-      "arrivals": 13.6,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (2.5)",
-      "exposure": 1.09,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.0,
-       "chl": 0.184,
-       "sal": 38.43,
-       "mld": 9.7
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.12,
-     "why": [
-      "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.71,
+      "drift": 0.86,
       "obs": 0.0,
       "wind_past": 1.0,
       "calm": 0.0,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 7.4,
+      "arrivals": 2.0,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (2.5)",
-      "exposure": 1.09,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 23,
-      "moon_age": 22.5,
-      "habitat_detail": {
-       "sst": 20.6,
-       "chl": 0.17,
-       "sal": 38.44,
-       "mld": 9.7
-      }
-     }
-    },
-    {
-     "date": "2026-12-03",
-     "level": "Faible",
-     "risk": 0.1,
-     "why": [
-      "un peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "un peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.42,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 3.2,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (2.5)",
-      "exposure": 1.09,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
-      "habitat_detail": {
-       "sst": 20.3,
-       "chl": 0.156,
-       "sal": 38.44,
-       "mld": 9.7
-      }
-     }
-    }
-   ],
-   "species": [
-    {
-     "name": "Pélagie (Pelagia noctiluca)",
-     "sting": "forte"
-    }
-   ]
-  },
-  "vincci": {
-   "name": "Vincci",
-   "exposure": {
-    "opening": 0.33,
-    "depth5km": 14.7
-   },
-   "days": [
-    {
-     "date": "2026-12-01",
-     "level": "Faible",
-     "risk": 0.1,
-     "why": [
-      "un peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "un peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.29,
-      "obs": 0.0,
-      "wind_past": 1.0,
-      "calm": 0.0,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 0.9,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.9)",
+      "drift_ref": "comparé à sa médiane (0.0)",
       "exposure": 1.1,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
+      "wind_kmh": 23,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 21.0,
-       "chl": 0.179,
+       "sst": 20.5,
+       "chl": 0.155,
        "sal": 38.43,
-       "mld": 7.8
+       "mld": 9.7
       }
      }
     },
     {
-     "date": "2026-12-02",
+     "date": "2026-12-04",
      "level": "Faible",
      "risk": 0.08,
      "why": [
@@ -623,28 +227,28 @@
      "factors": {
       "drift": 0.0,
       "obs": 0.0,
-      "wind_past": 0.95,
-      "calm": 0.05,
+      "wind_past": 1.0,
+      "calm": 0.0,
       "news": 0.0,
       "habitat": 0.84,
       "arrivals": 0.0,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (0.9)",
+      "drift_ref": "comparé à sa médiane (0.0)",
       "exposure": 1.1,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 23,
-      "moon_age": 22.5,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
       "habitat_detail": {
-       "sst": 20.7,
-       "chl": 0.168,
-       "sal": 38.44,
-       "mld": 7.7
+       "sst": 20.2,
+       "chl": 0.142,
+       "sal": 38.43,
+       "mld": 9.6
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-05",
      "level": "Faible",
      "risk": 0.08,
      "why": [
@@ -665,6 +269,363 @@
       "wind_past": 0.94,
       "calm": 0.06,
       "news": 0.0,
+      "habitat": 0.83,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (0.0)",
+      "exposure": 1.1,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 19.9,
+       "chl": 0.13,
+       "sal": 38.44,
+       "mld": 9.6
+      }
+     }
+    }
+   ],
+   "species": [
+    {
+     "name": "Pélagie (Pelagia noctiluca)",
+     "sting": "forte"
+    }
+   ]
+  },
+  "jazira": {
+   "name": "El Jazira",
+   "exposure": {
+    "opening": 0.17,
+    "depth5km": 9.9
+   },
+   "days": [
+    {
+     "date": "2026-12-03",
+     "level": "Faible",
+     "risk": 0.12,
+     "why": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.65,
+      "obs": 0.0,
+      "wind_past": 1.0,
+      "calm": 0.0,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 1.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (0.0)",
+      "exposure": 1.11,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 23,
+      "moon_age": 23.5,
+      "habitat_detail": {
+       "sst": 20.5,
+       "chl": 0.155,
+       "sal": 38.43,
+       "mld": 9.7
+      }
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "level": "Faible",
+     "risk": 0.08,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 1.0,
+      "calm": 0.0,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (0.0)",
+      "exposure": 1.11,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
+      "habitat_detail": {
+       "sst": 20.2,
+       "chl": 0.142,
+       "sal": 38.43,
+       "mld": 9.6
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.08,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.95,
+      "calm": 0.05,
+      "news": 0.0,
+      "habitat": 0.83,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (0.0)",
+      "exposure": 1.11,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 19.9,
+       "chl": 0.13,
+       "sal": 38.44,
+       "mld": 9.6
+      }
+     }
+    }
+   ],
+   "species": [
+    {
+     "name": "Pélagie (Pelagia noctiluca)",
+     "sting": "forte"
+    }
+   ]
+  },
+  "mahrez": {
+   "name": "Sunset",
+   "exposure": {
+    "opening": 0.31,
+    "depth5km": 9.9
+   },
+   "days": [
+    {
+     "date": "2026-12-03",
+     "level": "Faible",
+     "risk": 0.13,
+     "why": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.95,
+      "obs": 0.0,
+      "wind_past": 1.0,
+      "calm": 0.0,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 20.2,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (2.8)",
+      "exposure": 1.09,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 23,
+      "moon_age": 23.5,
+      "habitat_detail": {
+       "sst": 20.5,
+       "chl": 0.155,
+       "sal": 38.43,
+       "mld": 9.7
+      }
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "level": "Faible",
+     "risk": 0.12,
+     "why": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.74,
+      "obs": 0.0,
+      "wind_past": 1.0,
+      "calm": 0.0,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 9.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (2.8)",
+      "exposure": 1.09,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
+      "habitat_detail": {
+       "sst": 20.2,
+       "chl": 0.142,
+       "sal": 38.43,
+       "mld": 9.6
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.08,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.95,
+      "calm": 0.05,
+      "news": 0.0,
+      "habitat": 0.83,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (2.8)",
+      "exposure": 1.09,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 19.9,
+       "chl": 0.13,
+       "sal": 38.44,
+       "mld": 9.6
+      }
+     }
+    }
+   ],
+   "species": [
+    {
+     "name": "Pélagie (Pelagia noctiluca)",
+     "sting": "forte"
+    }
+   ]
+  },
+  "vincci": {
+   "name": "Vincci",
+   "exposure": {
+    "opening": 0.33,
+    "depth5km": 14.7
+   },
+   "days": [
+    {
+     "date": "2026-12-03",
+     "level": "Faible",
+     "risk": 0.12,
+     "why": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.64,
+      "obs": 0.0,
+      "wind_past": 0.93,
+      "calm": 0.07,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 2.8,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (0.9)",
+      "exposure": 1.1,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 23,
+      "moon_age": 23.5,
+      "habitat_detail": {
+       "sst": 20.5,
+       "chl": 0.156,
+       "sal": 38.43,
+       "mld": 7.7
+      }
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "level": "Faible",
+     "risk": 0.08,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.97,
+      "calm": 0.03,
+      "news": 0.0,
       "habitat": 0.84,
       "arrivals": 0.0,
       "from_obs": 0.0,
@@ -672,13 +633,52 @@
       "exposure": 1.1,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
       "habitat_detail": {
-       "sst": 20.3,
-       "chl": 0.157,
-       "sal": 38.46,
-       "mld": 7.7
+       "sst": 20.2,
+       "chl": 0.144,
+       "sal": 38.44,
+       "mld": 7.6
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.1,
+     "why": [
+      "un peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "un peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.3,
+      "obs": 0.0,
+      "wind_past": 0.93,
+      "calm": 0.07,
+      "news": 0.0,
+      "habitat": 0.83,
+      "arrivals": 1.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (0.9)",
+      "exposure": 1.1,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 20.0,
+       "chl": 0.133,
+       "sal": 38.44,
+       "mld": 7.6
       }
      }
     }
@@ -698,85 +698,46 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "level": "Faible",
-     "risk": 0.1,
+     "risk": 0.12,
      "why": [
-      "un peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
       "hors saison"
      ],
      "observe": null,
      "transport": [
-      "un peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
       "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.32,
+      "drift": 0.69,
       "obs": 0.0,
-      "wind_past": 0.88,
-      "calm": 0.12,
+      "wind_past": 0.84,
+      "calm": 0.16,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 1.9,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (1.9)",
-      "exposure": 1.07,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.0,
-       "chl": 0.179,
-       "sal": 38.43,
-       "mld": 7.8
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.09,
-     "why": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.17,
-      "obs": 0.0,
-      "wind_past": 0.83,
-      "calm": 0.17,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 0.9,
+      "arrivals": 5.7,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (1.9)",
       "exposure": 1.07,
       "season": 0.2,
       "strong_wind": false,
       "wind_kmh": 23,
-      "moon_age": 22.5,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 20.7,
-       "chl": 0.168,
-       "sal": 38.44,
+       "sst": 20.5,
+       "chl": 0.156,
+       "sal": 38.43,
        "mld": 7.7
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "level": "Faible",
      "risk": 0.1,
      "why": [
@@ -792,25 +753,64 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.33,
+      "drift": 0.43,
       "obs": 0.0,
-      "wind_past": 0.85,
-      "calm": 0.15,
+      "wind_past": 0.92,
+      "calm": 0.08,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 1.9,
+      "arrivals": 2.7,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (1.9)",
       "exposure": 1.07,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
       "habitat_detail": {
-       "sst": 20.3,
-       "chl": 0.157,
-       "sal": 38.46,
-       "mld": 7.7
+       "sst": 20.2,
+       "chl": 0.144,
+       "sal": 38.44,
+       "mld": 7.6
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.08,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.91,
+      "calm": 0.09,
+      "news": 0.0,
+      "habitat": 0.83,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (1.9)",
+      "exposure": 1.07,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 20.0,
+       "chl": 0.133,
+       "sal": 38.44,
+       "mld": 7.6
       }
      }
     }
@@ -830,9 +830,9 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "level": "Faible",
-     "risk": 0.12,
+     "risk": 0.13,
      "why": [
       "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
@@ -846,71 +846,71 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.65,
+      "drift": 0.83,
       "obs": 0.0,
-      "wind_past": 0.29,
-      "calm": 0.71,
+      "wind_past": 0.43,
+      "calm": 0.57,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 27.3,
+      "arrivals": 51.0,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (12.7)",
-      "exposure": 1.06,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.2,
-       "chl": 0.171,
-       "sal": 38.42,
-       "mld": 7.1
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.12,
-     "why": [
-      "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "courant et vent poussent vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.5,
-      "obs": 0.0,
-      "wind_past": 0.31,
-      "calm": 0.69,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 18.4,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (12.7)",
+      "drift_ref": "comparé à sa médiane (13.8)",
       "exposure": 1.06,
       "season": 0.2,
       "strong_wind": false,
       "wind_kmh": 23,
-      "moon_age": 22.5,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 20.9,
-       "chl": 0.162,
-       "sal": 38.42,
+       "sst": 20.7,
+       "chl": 0.152,
+       "sal": 38.43,
        "mld": 7.0
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "level": "Faible",
      "risk": 0.11,
+     "why": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.58,
+      "obs": 0.0,
+      "wind_past": 0.65,
+      "calm": 0.35,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 25.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (13.8)",
+      "exposure": 1.06,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
+      "habitat_detail": {
+       "sst": 20.5,
+       "chl": 0.143,
+       "sal": 38.41,
+       "mld": 7.0
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.09,
      "why": [
       "un peu de dérive vers la plage",
       "eau favorable aux méduses",
@@ -924,24 +924,24 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.42,
+      "drift": 0.21,
       "obs": 0.0,
-      "wind_past": 0.44,
-      "calm": 0.56,
+      "wind_past": 0.75,
+      "calm": 0.25,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 14.5,
+      "arrivals": 6.6,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (12.7)",
+      "drift_ref": "comparé à sa médiane (13.8)",
       "exposure": 1.06,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
       "habitat_detail": {
-       "sst": 20.6,
-       "chl": 0.154,
-       "sal": 38.45,
+       "sst": 20.3,
+       "chl": 0.133,
+       "sal": 38.42,
        "mld": 7.0
       }
      }
@@ -962,87 +962,48 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "level": "Faible",
-     "risk": 0.12,
+     "risk": 0.15,
      "why": [
-      "un peu de dérive vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
      ],
      "observe": null,
      "transport": [
-      "un peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
       "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.44,
+      "drift": 0.94,
       "obs": 0.0,
-      "wind_past": 0.04,
-      "calm": 0.96,
+      "wind_past": 0.1,
+      "calm": 0.9,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 1.9,
+      "arrivals": 11.0,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (1.1)",
-      "exposure": 1.07,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.2,
-       "chl": 0.171,
-       "sal": 38.42,
-       "mld": 7.1
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.11,
-     "why": [
-      "un peu de dérive vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
-     ],
-     "observe": null,
-     "transport": [
-      "un peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.28,
-      "obs": 0.0,
-      "wind_past": 0.04,
-      "calm": 0.96,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 1.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (1.1)",
+      "drift_ref": "comparé à sa médiane (1.4)",
       "exposure": 1.07,
       "season": 0.2,
       "strong_wind": false,
       "wind_kmh": 23,
-      "moon_age": 22.5,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 20.9,
-       "chl": 0.162,
-       "sal": 38.42,
+       "sst": 20.7,
+       "chl": 0.152,
+       "sal": 38.43,
        "mld": 7.0
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "level": "Faible",
-     "risk": 0.13,
+     "risk": 0.12,
      "why": [
       "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
@@ -1056,24 +1017,63 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.58,
+      "drift": 0.62,
       "obs": 0.0,
-      "wind_past": 0.12,
-      "calm": 0.88,
+      "wind_past": 0.38,
+      "calm": 0.62,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 2.8,
+      "arrivals": 3.7,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (1.1)",
+      "drift_ref": "comparé à sa médiane (1.4)",
       "exposure": 1.07,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
       "habitat_detail": {
-       "sst": 20.6,
-       "chl": 0.154,
-       "sal": 38.45,
+       "sst": 20.5,
+       "chl": 0.143,
+       "sal": 38.41,
+       "mld": 7.0
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.1,
+     "why": [
+      "un peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "un peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.25,
+      "obs": 0.0,
+      "wind_past": 0.55,
+      "calm": 0.45,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 1.1,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (1.4)",
+      "exposure": 1.07,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 20.3,
+       "chl": 0.133,
+       "sal": 38.42,
        "mld": 7.0
       }
      }
@@ -1094,91 +1094,52 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "level": "Faible",
-     "risk": 0.11,
+     "risk": 0.14,
      "why": [
-      "un peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "mer calme ces derniers jours",
       "eau favorable aux méduses"
      ],
      "observe": null,
      "transport": [
-      "un peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
       "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.26,
+      "drift": 0.82,
       "obs": 0.0,
-      "wind_past": 0.01,
-      "calm": 0.99,
+      "wind_past": 0.04,
+      "calm": 0.96,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 2.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (2.7)",
-      "exposure": 1.07,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.2,
-       "chl": 0.171,
-       "sal": 38.42,
-       "mld": 7.1
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.12,
-     "why": [
-      "un peu de dérive vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
-     ],
-     "observe": null,
-     "transport": [
-      "un peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.36,
-      "obs": 0.0,
-      "wind_past": 0.01,
-      "calm": 0.99,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 2.9,
+      "arrivals": 11.0,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (2.7)",
       "exposure": 1.07,
       "season": 0.2,
       "strong_wind": false,
       "wind_kmh": 23,
-      "moon_age": 22.5,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 20.9,
-       "chl": 0.162,
-       "sal": 38.42,
+       "sst": 20.7,
+       "chl": 0.152,
+       "sal": 38.43,
        "mld": 7.0
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "level": "Faible",
      "risk": 0.12,
      "why": [
       "courant et vent poussent vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
+      "eau favorable aux méduses",
+      "hors saison"
      ],
      "observe": null,
      "transport": [
@@ -1188,24 +1149,63 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.54,
+      "drift": 0.56,
       "obs": 0.0,
-      "wind_past": 0.05,
-      "calm": 0.95,
+      "wind_past": 0.29,
+      "calm": 0.71,
       "news": 0.0,
       "habitat": 0.84,
-      "arrivals": 5.0,
+      "arrivals": 5.3,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (2.7)",
       "exposure": 1.07,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
       "habitat_detail": {
-       "sst": 20.6,
-       "chl": 0.154,
-       "sal": 38.45,
+       "sst": 20.5,
+       "chl": 0.143,
+       "sal": 38.41,
+       "mld": 7.0
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.09,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.44,
+      "calm": 0.56,
+      "news": 0.0,
+      "habitat": 0.84,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (2.7)",
+      "exposure": 1.07,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 20.3,
+       "chl": 0.133,
+       "sal": 38.42,
        "mld": 7.0
       }
      }
@@ -1226,119 +1226,119 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "level": "Faible",
-     "risk": 0.11,
+     "risk": 0.15,
      "why": [
-      "peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "mer calme ces derniers jours",
       "eau favorable aux méduses"
      ],
      "observe": null,
      "transport": [
-      "peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
       "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.18,
+      "drift": 0.97,
       "obs": 0.0,
-      "wind_past": 0.0,
-      "calm": 1.0,
+      "wind_past": 0.03,
+      "calm": 0.97,
       "news": 0.0,
       "habitat": 0.85,
-      "arrivals": 1.9,
+      "arrivals": 35.8,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (4.5)",
-      "exposure": 1.09,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 21.0,
-       "chl": 0.164,
-       "sal": 38.36,
-       "mld": 7.1
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.12,
-     "why": [
-      "un peu de dérive vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
-     ],
-     "observe": null,
-     "transport": [
-      "un peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.39,
-      "obs": 0.0,
-      "wind_past": 0.0,
-      "calm": 1.0,
-      "news": 0.0,
-      "habitat": 0.84,
-      "arrivals": 5.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (4.5)",
+      "drift_ref": "comparé à sa médiane (4.4)",
       "exposure": 1.09,
       "season": 0.2,
       "strong_wind": false,
       "wind_kmh": 23,
-      "moon_age": 22.5,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 20.8,
-       "chl": 0.158,
-       "sal": 38.37,
+       "sst": 20.7,
+       "chl": 0.149,
+       "sal": 38.33,
        "mld": 7.1
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "level": "Faible",
-     "risk": 0.12,
+     "risk": 0.15,
      "why": [
-      "un peu de dérive vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
+      "courant et vent poussent vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
      ],
      "observe": null,
      "transport": [
-      "un peu de dérive vers la plage",
+      "courant et vent poussent vers la plage",
       "eau favorable aux méduses",
       "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.44,
+      "drift": 0.95,
       "obs": 0.0,
-      "wind_past": 0.04,
-      "calm": 0.96,
+      "wind_past": 0.25,
+      "calm": 0.75,
       "news": 0.0,
       "habitat": 0.85,
-      "arrivals": 5.8,
+      "arrivals": 28.7,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (4.5)",
+      "drift_ref": "comparé à sa médiane (4.4)",
       "exposure": 1.09,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 23.5,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
       "habitat_detail": {
        "sst": 20.5,
-       "chl": 0.151,
-       "sal": 38.34,
-       "mld": 7.1
+       "chl": 0.141,
+       "sal": 38.28,
+       "mld": 7.0
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.09,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.39,
+      "calm": 0.61,
+      "news": 0.0,
+      "habitat": 0.85,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (4.4)",
+      "exposure": 1.09,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 20.3,
+       "chl": 0.132,
+       "sal": 38.27,
+       "mld": 7.0
       }
      }
     }
@@ -1358,84 +1358,6 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
-     "level": "Faible",
-     "risk": 0.1,
-     "why": [
-      "peu de dérive vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 0.0,
-      "calm": 1.0,
-      "news": 0.0,
-      "habitat": 0.83,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (1.9)",
-      "exposure": 1.09,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 22,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 20.6,
-       "chl": 0.15,
-       "sal": 38.55,
-       "mld": 6.5
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.1,
-     "why": [
-      "peu de dérive vers la plage",
-      "mer calme ces derniers jours",
-      "eau favorable aux méduses"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "eau favorable aux méduses",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 0.0,
-      "calm": 1.0,
-      "news": 0.0,
-      "habitat": 0.83,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (1.9)",
-      "exposure": 1.09,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 23,
-      "moon_age": 22.5,
-      "habitat_detail": {
-       "sst": 20.2,
-       "chl": 0.146,
-       "sal": 38.55,
-       "mld": 6.5
-      }
-     }
-    },
-    {
      "date": "2026-12-03",
      "level": "Faible",
      "risk": 0.1,
@@ -1460,16 +1382,94 @@
       "habitat": 0.83,
       "arrivals": 0.0,
       "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (1.9)",
+      "drift_ref": "comparé à sa médiane (1.7)",
       "exposure": 1.09,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 22,
+      "wind_kmh": 23,
       "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 20.0,
-       "chl": 0.143,
-       "sal": 38.56,
+       "sst": 20.2,
+       "chl": 0.14,
+       "sal": 38.54,
+       "mld": 6.4
+      }
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "level": "Faible",
+     "risk": 0.1,
+     "why": [
+      "peu de dérive vers la plage",
+      "mer calme ces derniers jours",
+      "eau favorable aux méduses"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.06,
+      "calm": 0.94,
+      "news": 0.0,
+      "habitat": 0.82,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (1.7)",
+      "exposure": 1.09,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 13,
+      "moon_age": 24.5,
+      "habitat_detail": {
+       "sst": 19.9,
+       "chl": 0.136,
+       "sal": 38.53,
+       "mld": 6.4
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.09,
+     "why": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "eau favorable aux méduses",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.13,
+      "calm": 0.87,
+      "news": 0.0,
+      "habitat": 0.8,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (1.7)",
+      "exposure": 1.09,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 20,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 19.7,
+       "chl": 0.13,
+       "sal": 38.53,
        "mld": 6.4
       }
      }
@@ -1490,81 +1490,81 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "level": "Faible",
-     "risk": 0.13,
+     "risk": 0.11,
      "why": [
-      "courant et vent poussent vers la plage",
+      "un peu de dérive vers la plage",
       "hors saison"
      ],
      "observe": null,
      "transport": [
-      "courant et vent poussent vers la plage",
+      "un peu de dérive vers la plage",
       "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.76,
+      "drift": 0.49,
       "obs": 0.0,
-      "wind_past": 0.42,
-      "calm": 0.58,
+      "wind_past": 0.26,
+      "calm": 0.74,
       "news": 0.0,
-      "habitat": 0.74,
-      "arrivals": 20.1,
+      "habitat": 0.68,
+      "arrivals": 9.8,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (6.7)",
       "exposure": 1.08,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 6,
-      "moon_age": 21.5,
+      "wind_kmh": 17,
+      "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 19.9,
-       "chl": 0.187,
-       "sal": 40.24,
+       "sst": 19.3,
+       "chl": 0.15,
+       "sal": 40.06,
        "mld": 6.5
       }
      }
     },
     {
-     "date": "2026-12-02",
+     "date": "2026-12-04",
      "level": "Faible",
-     "risk": 0.12,
+     "risk": 0.08,
      "why": [
-      "courant et vent poussent vers la plage",
+      "peu de dérive vers la plage",
       "hors saison"
      ],
      "observe": null,
      "transport": [
-      "courant et vent poussent vers la plage",
+      "peu de dérive vers la plage",
       "hors saison"
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.67,
+      "drift": 0.0,
       "obs": 0.0,
-      "wind_past": 0.32,
-      "calm": 0.68,
+      "wind_past": 0.24,
+      "calm": 0.76,
       "news": 0.0,
-      "habitat": 0.7,
-      "arrivals": 16.0,
+      "habitat": 0.65,
+      "arrivals": 0.0,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (6.7)",
       "exposure": 1.08,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 10,
-      "moon_age": 22.5,
+      "wind_kmh": 12,
+      "moon_age": 24.5,
       "habitat_detail": {
-       "sst": 19.4,
-       "chl": 0.168,
-       "sal": 40.16,
+       "sst": 18.9,
+       "chl": 0.14,
+       "sal": 40.05,
        "mld": 6.4
       }
      }
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-05",
      "level": "Faible",
      "risk": 0.1,
      "why": [
@@ -1578,25 +1578,25 @@
      ],
      "confiance": "insuffisant",
      "factors": {
-      "drift": 0.23,
+      "drift": 0.32,
       "obs": 0.0,
-      "wind_past": 0.26,
-      "calm": 0.74,
+      "wind_past": 0.21,
+      "calm": 0.79,
       "news": 0.0,
-      "habitat": 0.66,
-      "arrivals": 3.8,
+      "habitat": 0.62,
+      "arrivals": 5.6,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (6.7)",
       "exposure": 1.08,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 16,
-      "moon_age": 23.5,
+      "wind_kmh": 6,
+      "moon_age": 25.5,
       "habitat_detail": {
-       "sst": 19.0,
-       "chl": 0.154,
-       "sal": 40.07,
-       "mld": 6.4
+       "sst": 18.5,
+       "chl": 0.133,
+       "sal": 40.08,
+       "mld": 6.3
       }
      }
     }
@@ -1616,80 +1616,6 @@
    },
    "days": [
     {
-     "date": "2026-12-01",
-     "level": "Faible",
-     "risk": 0.11,
-     "why": [
-      "un peu de dérive vers la plage",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "un peu de dérive vers la plage",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.42,
-      "obs": 0.0,
-      "wind_past": 0.44,
-      "calm": 0.56,
-      "news": 0.0,
-      "habitat": 0.75,
-      "arrivals": 7.7,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (6.6)",
-      "exposure": 1.07,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 6,
-      "moon_age": 21.5,
-      "habitat_detail": {
-       "sst": 20.0,
-       "chl": 0.186,
-       "sal": 39.65,
-       "mld": 6.5
-      }
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "level": "Faible",
-     "risk": 0.08,
-     "why": [
-      "peu de dérive vers la plage",
-      "hors saison"
-     ],
-     "observe": null,
-     "transport": [
-      "peu de dérive vers la plage",
-      "hors saison"
-     ],
-     "confiance": "insuffisant",
-     "factors": {
-      "drift": 0.0,
-      "obs": 0.0,
-      "wind_past": 0.34,
-      "calm": 0.66,
-      "news": 0.0,
-      "habitat": 0.73,
-      "arrivals": 0.0,
-      "from_obs": 0.0,
-      "drift_ref": "comparé à sa médiane (6.6)",
-      "exposure": 1.07,
-      "season": 0.2,
-      "strong_wind": false,
-      "wind_kmh": 10,
-      "moon_age": 22.5,
-      "habitat_detail": {
-       "sst": 19.6,
-       "chl": 0.17,
-       "sal": 39.56,
-       "mld": 6.4
-      }
-     }
-    },
-    {
      "date": "2026-12-03",
      "level": "Faible",
      "risk": 0.08,
@@ -1706,23 +1632,97 @@
      "factors": {
       "drift": 0.0,
       "obs": 0.0,
-      "wind_past": 0.28,
-      "calm": 0.72,
+      "wind_past": 0.29,
+      "calm": 0.71,
       "news": 0.0,
-      "habitat": 0.7,
+      "habitat": 0.72,
       "arrivals": 0.0,
       "from_obs": 0.0,
       "drift_ref": "comparé à sa médiane (6.6)",
       "exposure": 1.07,
       "season": 0.2,
       "strong_wind": false,
-      "wind_kmh": 16,
+      "wind_kmh": 17,
       "moon_age": 23.5,
       "habitat_detail": {
-       "sst": 19.2,
-       "chl": 0.156,
+       "sst": 19.4,
+       "chl": 0.153,
+       "sal": 39.43,
+       "mld": 6.4
+      }
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "level": "Faible",
+     "risk": 0.08,
+     "why": [
+      "peu de dérive vers la plage",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.0,
+      "obs": 0.0,
+      "wind_past": 0.27,
+      "calm": 0.73,
+      "news": 0.0,
+      "habitat": 0.68,
+      "arrivals": 0.0,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (6.6)",
+      "exposure": 1.07,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 12,
+      "moon_age": 24.5,
+      "habitat_detail": {
+       "sst": 19.0,
+       "chl": 0.142,
        "sal": 39.39,
        "mld": 6.4
+      }
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "level": "Faible",
+     "risk": 0.09,
+     "why": [
+      "peu de dérive vers la plage",
+      "hors saison"
+     ],
+     "observe": null,
+     "transport": [
+      "peu de dérive vers la plage",
+      "hors saison"
+     ],
+     "confiance": "insuffisant",
+     "factors": {
+      "drift": 0.08,
+      "obs": 0.0,
+      "wind_past": 0.26,
+      "calm": 0.74,
+      "news": 0.0,
+      "habitat": 0.65,
+      "arrivals": 1.2,
+      "from_obs": 0.0,
+      "drift_ref": "comparé à sa médiane (6.6)",
+      "exposure": 1.07,
+      "season": 0.2,
+      "strong_wind": false,
+      "wind_kmh": 6,
+      "moon_age": 25.5,
+      "habitat_detail": {
+       "sst": 18.6,
+       "chl": 0.133,
+       "sal": 39.42,
+       "mld": 6.3
       }
      }
     }
