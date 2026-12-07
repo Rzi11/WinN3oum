@@ -1,15 +1,92 @@
 {
- "generated": "2026-12-06T12:28:42Z",
+ "generated": "2026-12-07T14:05:29Z",
  "version": "v0.8",
  "horizon_jours": 8,
- "actifs": [],
- "termines": [
+ "actifs": [
   {
-   "id": 7,
-   "nom": "Zone n°7 · pélagies repérées en pleine mer le 03/11",
-   "fin": "2026-11-16",
-   "raison": "arrivé à la côte ou sorti de la zone (en pleine mer)"
-  },
+   "id": 14,
+   "nom": "Zone n°14 · méduses nomades repérées au large de sud de la Sicile le 06/12",
+   "espece": "méduses nomades",
+   "ne": "2026-12-06",
+   "vu_pres": "au large de sud de la Sicile",
+   "source": "iNaturalist",
+   "age_jours": 0,
+   "force": 0.778,
+   "confirmations": 0,
+   "contradictions": 0,
+   "dernier_vu": "2026-12-06",
+   "position": {
+    "lat": 37.01,
+    "lon": 14.168,
+    "lieu": "près de sud de la Sicile"
+   },
+   "etalement_km": 3.3,
+   "distance_djerba_km": 463,
+   "tendance": "nouveau",
+   "cap": "eloigne",
+   "message": "S'éloigne de Djerba (direction : en pleine mer).",
+   "arrivees": [],
+   "trace": [
+    {
+     "date": "2026-12-07",
+     "lat": 37.01,
+     "lon": 14.168,
+     "etalement": 3.3
+    }
+   ],
+   "prevision": [
+    {
+     "date": "2026-12-07",
+     "lat": 36.993,
+     "lon": 14.136,
+     "etalement": 4.0
+    },
+    {
+     "date": "2026-12-08",
+     "lat": 36.917,
+     "lon": 14.097,
+     "etalement": 9.7
+    },
+    {
+     "date": "2026-12-09",
+     "lat": 36.85,
+     "lon": 14.234,
+     "etalement": 14.5
+    },
+    {
+     "date": "2026-12-10",
+     "lat": 36.688,
+     "lon": 14.562,
+     "etalement": 29.7
+    },
+    {
+     "date": "2026-12-11",
+     "lat": 36.555,
+     "lon": 14.785,
+     "etalement": 35.6
+    },
+    {
+     "date": "2026-12-12",
+     "lat": 36.341,
+     "lon": 15.343,
+     "etalement": 28.6
+    },
+    {
+     "date": "2026-12-13",
+     "lat": 36.347,
+     "lon": 15.365,
+     "etalement": 25.6
+    },
+    {
+     "date": "2026-12-14",
+     "lat": 36.286,
+     "lon": 15.405,
+     "etalement": 24.5
+    }
+   ]
+  }
+ ],
+ "termines": [
   {
    "id": 3,
    "nom": "Zone n°3 · méduses repérées près de Kélibia le 22/10",
