@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:00:02Z",
+ "generated": "2026-12-15T23:45:00Z",
  "version": "v0.8",
  "horizon_jours": 8,
  "actifs": [
@@ -10,21 +10,21 @@
    "ne": "2026-12-09",
    "vu_pres": "près de Malte",
    "source": "iNaturalist",
-   "age_jours": 4,
-   "force": 0.624,
+   "age_jours": 5,
+   "force": 0.589,
    "confirmations": 0,
    "contradictions": 0,
    "dernier_vu": "2026-12-09",
    "position": {
-    "lat": 35.597,
-    "lon": 15.023,
+    "lat": 35.54,
+    "lon": 15.03,
     "lieu": "au large de Malte"
    },
-   "etalement_km": 33.8,
-   "distance_djerba_km": 426,
+   "etalement_km": 37.2,
+   "distance_djerba_km": 423,
    "tendance": "stable",
-   "cap": "reste",
-   "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
+   "cap": "rapproche",
+   "message": "Se dirige vers Djerba, sans arriver sur nos plages dans les simulations à 8 jours.",
    "arrivees": [],
    "trace": [
     {
@@ -38,56 +38,62 @@
      "lat": 35.597,
      "lon": 15.023,
      "etalement": 33.8
+    },
+    {
+     "date": "2026-12-15",
+     "lat": 35.54,
+     "lon": 15.03,
+     "etalement": 37.2
     }
    ],
    "prevision": [
     {
-     "date": "2026-12-14",
-     "lat": 35.641,
-     "lon": 15.023,
-     "etalement": 34.8
-    },
-    {
      "date": "2026-12-15",
-     "lat": 35.532,
-     "lon": 15.003,
-     "etalement": 36.6
+     "lat": 35.495,
+     "lon": 14.96,
+     "etalement": 37.8
     },
     {
      "date": "2026-12-16",
-     "lat": 35.397,
-     "lon": 14.876,
-     "etalement": 37.9
+     "lat": 35.362,
+     "lon": 14.864,
+     "etalement": 42.8
     },
     {
      "date": "2026-12-17",
-     "lat": 35.344,
-     "lon": 14.851,
-     "etalement": 38.6
+     "lat": 35.343,
+     "lon": 14.831,
+     "etalement": 45.7
     },
     {
      "date": "2026-12-18",
-     "lat": 35.42,
-     "lon": 14.91,
-     "etalement": 38.5
+     "lat": 35.408,
+     "lon": 14.892,
+     "etalement": 47.9
     },
     {
      "date": "2026-12-19",
-     "lat": 35.571,
-     "lon": 14.96,
-     "etalement": 34.7
+     "lat": 35.544,
+     "lon": 14.966,
+     "etalement": 45.6
     },
     {
      "date": "2026-12-20",
-     "lat": 35.592,
-     "lon": 15.011,
-     "etalement": 33.5
+     "lat": 35.585,
+     "lon": 14.95,
+     "etalement": 44.8
     },
     {
      "date": "2026-12-21",
-     "lat": 35.692,
-     "lon": 15.066,
-     "etalement": 29.1
+     "lat": 35.58,
+     "lon": 14.78,
+     "etalement": 35.6
+    },
+    {
+     "date": "2026-12-22",
+     "lat": 35.476,
+     "lon": 14.747,
+     "etalement": 38.0
     }
    ]
   },
@@ -98,21 +104,21 @@
    "ne": "2026-12-06",
    "vu_pres": "au large de sud de la Sicile",
    "source": "iNaturalist",
-   "age_jours": 7,
-   "force": 0.518,
+   "age_jours": 8,
+   "force": 0.489,
    "confirmations": 0,
    "contradictions": 0,
    "dernier_vu": "2026-12-06",
    "position": {
-    "lat": 36.278,
-    "lon": 15.048,
+    "lat": 36.163,
+    "lon": 15.23,
     "lieu": "au large de Malte"
    },
-   "etalement_km": 51.0,
-   "distance_djerba_km": 466,
-   "tendance": "stable",
-   "cap": "reste",
-   "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
+   "etalement_km": 42.1,
+   "distance_djerba_km": 473,
+   "tendance": "s'éloigne",
+   "cap": "rapproche",
+   "message": "Se dirige vers Djerba, sans arriver sur nos plages dans les simulations à 8 jours.",
    "arrivees": [],
    "trace": [
     {
@@ -162,56 +168,62 @@
      "lat": 36.278,
      "lon": 15.048,
      "etalement": 51.0
+    },
+    {
+     "date": "2026-12-15",
+     "lat": 36.163,
+     "lon": 15.23,
+     "etalement": 42.1
     }
    ],
    "prevision": [
     {
-     "date": "2026-12-14",
-     "lat": 36.261,
-     "lon": 15.147,
-     "etalement": 50.9
-    },
-    {
      "date": "2026-12-15",
-     "lat": 36.137,
-     "lon": 15.217,
-     "etalement": 41.6
+     "lat": 36.085,
+     "lon": 15.204,
+     "etalement": 38.9
     },
     {
      "date": "2026-12-16",
-     "lat": 35.926,
-     "lon": 15.154,
-     "etalement": 39.5
+     "lat": 35.851,
+     "lon": 15.148,
+     "etalement": 39.8
     },
     {
      "date": "2026-12-17",
-     "lat": 35.865,
-     "lon": 15.198,
+     "lat": 35.798,
+     "lon": 15.165,
      "etalement": 38.1
     },
     {
      "date": "2026-12-18",
-     "lat": 35.969,
-     "lon": 15.228,
-     "etalement": 36.5
+     "lat": 35.9,
+     "lon": 15.161,
+     "etalement": 32.1
     },
     {
      "date": "2026-12-19",
-     "lat": 36.06,
-     "lon": 15.261,
-     "etalement": 30.7
+     "lat": 35.983,
+     "lon": 15.259,
+     "etalement": 28.1
     },
     {
      "date": "2026-12-20",
-     "lat": 36.066,
-     "lon": 15.329,
-     "etalement": 29.8
+     "lat": 36.029,
+     "lon": 15.314,
+     "etalement": 25.6
     },
     {
      "date": "2026-12-21",
-     "lat": 36.051,
-     "lon": 15.253,
-     "etalement": 23.3
+     "lat": 36.096,
+     "lon": 15.293,
+     "etalement": 23.6
+    },
+    {
+     "date": "2026-12-22",
+     "lat": 36.012,
+     "lon": 15.298,
+     "etalement": 26.4
     }
    ]
   }
