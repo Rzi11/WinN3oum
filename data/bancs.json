@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:54:07Z",
+ "generated": "2026-12-25T11:03:25Z",
  "version": "v0.8",
  "horizon_jours": 8,
  "actifs": [
@@ -10,21 +10,21 @@
    "ne": "2026-12-09",
    "vu_pres": "près de Malte",
    "source": "iNaturalist",
-   "age_jours": 14,
-   "force": 0.351,
+   "age_jours": 15,
+   "force": 0.331,
    "confirmations": 0,
    "contradictions": 0,
    "dernier_vu": "2026-12-09",
    "position": {
-    "lat": 35.359,
-    "lon": 14.878,
+    "lat": 35.15,
+    "lon": 14.678,
     "lieu": "au large de Malte"
    },
-   "etalement_km": 55.3,
-   "distance_djerba_km": 402,
+   "etalement_km": 56.3,
+   "distance_djerba_km": 376,
    "tendance": "se rapproche",
-   "cap": "reste",
-   "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
+   "cap": "eloigne",
+   "message": "S'éloigne de Djerba (direction : en pleine mer).",
    "arrivees": [],
    "trace": [
     {
@@ -98,56 +98,62 @@
      "lat": 35.359,
      "lon": 14.878,
      "etalement": 55.3
+    },
+    {
+     "date": "2026-12-25",
+     "lat": 35.15,
+     "lon": 14.678,
+     "etalement": 56.3
     }
    ],
    "prevision": [
     {
-     "date": "2026-12-24",
-     "lat": 35.299,
-     "lon": 14.802,
-     "etalement": 58.1
-    },
-    {
      "date": "2026-12-25",
-     "lat": 35.109,
-     "lon": 14.626,
-     "etalement": 52.4
+     "lat": 35.099,
+     "lon": 14.64,
+     "etalement": 52.7
     },
     {
      "date": "2026-12-26",
-     "lat": 34.999,
-     "lon": 14.612,
-     "etalement": 24.5
+     "lat": 34.992,
+     "lon": 14.668,
+     "etalement": 26.5
     },
     {
      "date": "2026-12-27",
-     "lat": 34.848,
-     "lon": 14.776,
-     "etalement": 28.4
+     "lat": 34.834,
+     "lon": 14.793,
+     "etalement": 31.1
     },
     {
      "date": "2026-12-28",
-     "lat": 34.706,
+     "lat": 34.726,
      "lon": 14.985,
-     "etalement": 32.5
+     "etalement": 34.4
     },
     {
      "date": "2026-12-29",
-     "lat": 34.555,
-     "lon": 15.086,
-     "etalement": 39.7
+     "lat": 34.603,
+     "lon": 15.085,
+     "etalement": 42.8
     },
     {
      "date": "2026-12-30",
-     "lat": 34.375,
-     "lon": 15.171,
-     "etalement": 47.8
+     "lat": 34.448,
+     "lon": 15.119,
+     "etalement": 52.3
     },
     {
      "date": "2026-12-31",
-     "lat": 34.142,
-     "lon": 15.25,
-     "etalement": 59.6
+     "lat": 34.287,
+     "lon": 15.22,
+     "etalement": 64.3
+    },
+    {
+     "date": "2027-01-01",
+     "lat": 34.257,
+     "lon": 15.342,
+     "etalement": 81.1
     }
    ]
   }
