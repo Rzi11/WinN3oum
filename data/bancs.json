@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:03:25Z",
+ "generated": "2026-12-26T10:35:28Z",
  "version": "v0.8",
  "horizon_jours": 8,
  "actifs": [
@@ -10,18 +10,18 @@
    "ne": "2026-12-09",
    "vu_pres": "près de Malte",
    "source": "iNaturalist",
-   "age_jours": 15,
-   "force": 0.331,
+   "age_jours": 16,
+   "force": 0.312,
    "confirmations": 0,
    "contradictions": 0,
    "dernier_vu": "2026-12-09",
    "position": {
-    "lat": 35.15,
-    "lon": 14.678,
-    "lieu": "au large de Malte"
+    "lat": 35.061,
+    "lon": 14.578,
+    "lieu": "en pleine mer"
    },
-   "etalement_km": 56.3,
-   "distance_djerba_km": 376,
+   "etalement_km": 26.3,
+   "distance_djerba_km": 364,
    "tendance": "se rapproche",
    "cap": "eloigne",
    "message": "S'éloigne de Djerba (direction : en pleine mer).",
@@ -104,67 +104,67 @@
      "lat": 35.15,
      "lon": 14.678,
      "etalement": 56.3
+    },
+    {
+     "date": "2026-12-26",
+     "lat": 35.061,
+     "lon": 14.578,
+     "etalement": 26.3
     }
    ],
    "prevision": [
     {
-     "date": "2026-12-25",
-     "lat": 35.099,
-     "lon": 14.64,
-     "etalement": 52.7
-    },
-    {
      "date": "2026-12-26",
-     "lat": 34.992,
-     "lon": 14.668,
-     "etalement": 26.5
+     "lat": 34.967,
+     "lon": 14.68,
+     "etalement": 30.0
     },
     {
      "date": "2026-12-27",
-     "lat": 34.834,
-     "lon": 14.793,
-     "etalement": 31.1
+     "lat": 34.759,
+     "lon": 14.802,
+     "etalement": 38.7
     },
     {
      "date": "2026-12-28",
-     "lat": 34.726,
-     "lon": 14.985,
-     "etalement": 34.4
+     "lat": 34.534,
+     "lon": 14.961,
+     "etalement": 47.5
     },
     {
      "date": "2026-12-29",
-     "lat": 34.603,
-     "lon": 15.085,
-     "etalement": 42.8
+     "lat": 34.299,
+     "lon": 15.109,
+     "etalement": 57.1
     },
     {
      "date": "2026-12-30",
-     "lat": 34.448,
-     "lon": 15.119,
-     "etalement": 52.3
+     "lat": 34.038,
+     "lon": 15.276,
+     "etalement": 72.4
     },
     {
      "date": "2026-12-31",
-     "lat": 34.287,
-     "lon": 15.22,
-     "etalement": 64.3
+     "lat": 33.722,
+     "lon": 15.369,
+     "etalement": 77.6
     },
     {
      "date": "2027-01-01",
-     "lat": 34.257,
-     "lon": 15.342,
-     "etalement": 81.1
+     "lat": 33.546,
+     "lon": 15.439,
+     "etalement": 86.1
+    },
+    {
+     "date": "2027-01-02",
+     "lat": 33.642,
+     "lon": 15.429,
+     "etalement": 99.2
     }
    ]
   }
  ],
  "termines": [
-  {
-   "id": 13,
-   "nom": "Zone n°13 · méduses chou-fleur repérées au large de sud de la Sicile le 27/11",
-   "fin": "2026-12-05",
-   "raison": "trop dispersé : on ne peut plus dire où il est"
-  },
   {
    "id": 14,
    "nom": "Zone n°14 · méduses nomades repérées au large de sud de la Sicile le 06/12",
