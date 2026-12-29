@@ -5123,67 +5123,132 @@
   "2026-12-29|aghir": {
    "level": "Faible",
    "risk": 0.08,
-   "run": "2026-12-28"
+   "run": "2026-12-29"
   },
   "2026-12-29|bowling": {
    "level": "Faible",
    "risk": 0.1,
-   "run": "2026-12-28"
+   "run": "2026-12-29"
   },
   "2026-12-29|hachen": {
    "level": "Faible",
    "risk": 0.07,
-   "run": "2026-12-28"
+   "run": "2026-12-29"
   },
   "2026-12-29|hadria": {
    "level": "Faible",
-   "risk": 0.09,
-   "run": "2026-12-28"
+   "risk": 0.1,
+   "run": "2026-12-29"
   },
   "2026-12-29|jazira": {
    "level": "Faible",
-   "risk": 0.07,
-   "run": "2026-12-28"
+   "risk": 0.1,
+   "run": "2026-12-29"
   },
   "2026-12-29|jmour": {
    "level": "Faible",
    "risk": 0.09,
-   "run": "2026-12-28"
+   "run": "2026-12-29"
   },
   "2026-12-29|mahrez": {
    "level": "Faible",
-   "risk": 0.11,
-   "run": "2026-12-28"
+   "risk": 0.12,
+   "run": "2026-12-29"
   },
   "2026-12-29|rmel": {
    "level": "Faible",
    "risk": 0.12,
-   "run": "2026-12-28"
+   "run": "2026-12-29"
   },
   "2026-12-29|seguia": {
    "level": "Faible",
-   "risk": 0.08,
-   "run": "2026-12-28"
+   "risk": 0.1,
+   "run": "2026-12-29"
   },
   "2026-12-29|taguermess": {
    "level": "Faible",
-   "risk": 0.09,
-   "run": "2026-12-28"
+   "risk": 0.12,
+   "run": "2026-12-29"
   },
   "2026-12-29|vincci": {
    "level": "Faible",
-   "risk": 0.07,
-   "run": "2026-12-28"
+   "risk": 0.11,
+   "run": "2026-12-29"
   },
   "2026-12-29|yahya": {
    "level": "Faible",
    "risk": 0.09,
-   "run": "2026-12-28"
+   "run": "2026-12-29"
   },
   "2026-12-29|yati2": {
    "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|aghir": {
+   "level": "Faible",
    "risk": 0.08,
-   "run": "2026-12-28"
+   "run": "2026-12-29"
+  },
+  "2026-12-30|bowling": {
+   "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|hachen": {
+   "level": "Faible",
+   "risk": 0.07,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|hadria": {
+   "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|jazira": {
+   "level": "Faible",
+   "risk": 0.11,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|jmour": {
+   "level": "Faible",
+   "risk": 0.07,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|mahrez": {
+   "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|rmel": {
+   "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|seguia": {
+   "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|taguermess": {
+   "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|vincci": {
+   "level": "Faible",
+   "risk": 0.13,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|yahya": {
+   "level": "Faible",
+   "risk": 0.07,
+   "run": "2026-12-29"
+  },
+  "2026-12-30|yati2": {
+   "level": "Faible",
+   "risk": 0.1,
+   "run": "2026-12-29"
   }
  },
  "observations": [],
