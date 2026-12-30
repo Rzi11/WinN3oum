@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:32:50Z",
+ "generated": "2026-12-30T11:12:15Z",
  "version": "v0.8",
  "horizon_jours": 8,
  "actifs": [
@@ -10,18 +10,18 @@
    "ne": "2026-12-27",
    "vu_pres": "près de Kélibia",
    "source": "iNaturalist",
-   "age_jours": 1,
-   "force": 0.738,
+   "age_jours": 2,
+   "force": 0.697,
    "confirmations": 0,
    "contradictions": 0,
    "dernier_vu": "2026-12-27",
    "position": {
-    "lat": 36.365,
-    "lon": 11.33,
-    "lieu": "au large de Kélibia"
+    "lat": 36.198,
+    "lon": 11.35,
+    "lieu": "au large de Monastir"
    },
-   "etalement_km": 29.4,
-   "distance_djerba_km": 288,
+   "etalement_km": 42.0,
+   "distance_djerba_km": 270,
    "tendance": "se rapproche",
    "cap": "reste",
    "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
@@ -38,234 +38,102 @@
      "lat": 36.365,
      "lon": 11.33,
      "etalement": 29.4
+    },
+    {
+     "date": "2026-12-30",
+     "lat": 36.198,
+     "lon": 11.35,
+     "etalement": 42.0
     }
    ],
    "prevision": [
     {
-     "date": "2026-12-29",
-     "lat": 36.233,
-     "lon": 11.346,
-     "etalement": 37.2
-    },
-    {
      "date": "2026-12-30",
-     "lat": 36.125,
-     "lon": 11.402,
-     "etalement": 46.0
+     "lat": 36.17,
+     "lon": 11.403,
+     "etalement": 43.3
     },
     {
      "date": "2026-12-31",
-     "lat": 36.216,
-     "lon": 11.531,
-     "etalement": 50.5
+     "lat": 36.242,
+     "lon": 11.598,
+     "etalement": 46.4
     },
     {
      "date": "2027-01-01",
-     "lat": 36.216,
-     "lon": 11.907,
-     "etalement": 70.8
+     "lat": 36.196,
+     "lon": 11.9,
+     "etalement": 61.7
     },
     {
      "date": "2027-01-02",
-     "lat": 36.134,
-     "lon": 12.193,
-     "etalement": 92.9
+     "lat": 36.15,
+     "lon": 12.09,
+     "etalement": 81.1
     },
     {
      "date": "2027-01-03",
-     "lat": 36.214,
-     "lon": 12.537,
-     "etalement": 113.6
+     "lat": 36.259,
+     "lon": 12.345,
+     "etalement": 101.9
     },
     {
      "date": "2027-01-04",
-     "lat": 36.011,
-     "lon": 12.87,
-     "etalement": 126.2
+     "lat": 36.06,
+     "lon": 12.639,
+     "etalement": 121.7
     },
     {
      "date": "2027-01-05",
-     "lat": 35.661,
-     "lon": 13.058,
-     "etalement": 134.9
+     "lat": 35.737,
+     "lon": 12.801,
+     "etalement": 136.1
+    },
+    {
+     "date": "2027-01-06",
+     "lat": 35.409,
+     "lon": 13.177,
+     "etalement": 150.0
     }
    ]
   },
   {
-   "id": 15,
-   "nom": "Zone n°15 · méduses chou-fleur repérées près de Malte le 09/12",
+   "id": 18,
+   "nom": "Zone n°18 · méduses chou-fleur repérées au large de Kélibia le 27/12",
    "espece": "méduses chou-fleur",
-   "ne": "2026-12-09",
-   "vu_pres": "près de Malte",
+   "ne": "2026-12-27",
+   "vu_pres": "au large de Kélibia",
    "source": "iNaturalist",
-   "age_jours": 19,
-   "force": 0.261,
-   "confirmations": 0,
+   "age_jours": 2,
+   "force": 0.872,
+   "confirmations": 1,
    "contradictions": 0,
-   "dernier_vu": "2026-12-09",
+   "dernier_vu": "2026-12-29",
    "position": {
-    "lat": 34.352,
-    "lon": 15.098,
-    "lieu": "en pleine mer"
+    "lat": 37.008,
+    "lon": 10.829,
+    "lieu": "au large de Kélibia"
    },
-   "etalement_km": 49.5,
-   "distance_djerba_km": 390,
-   "tendance": "s'éloigne",
-   "cap": "eloigne",
-   "message": "S'éloigne de Djerba (direction : en pleine mer).",
+   "etalement_km": 2.3,
+   "distance_djerba_km": 357,
+   "tendance": "nouveau",
+   "cap": "reste",
+   "message": "Reste dans sa zone, pas de menace pour Djerba d'ici 8 jours.",
    "arrivees": [],
    "trace": [
     {
-     "date": "2026-12-13",
-     "lat": 35.585,
-     "lon": 14.992,
-     "etalement": 30.7
-    },
-    {
-     "date": "2026-12-14",
-     "lat": 35.597,
-     "lon": 15.023,
-     "etalement": 33.8
-    },
-    {
-     "date": "2026-12-15",
-     "lat": 35.54,
-     "lon": 15.03,
-     "etalement": 37.2
-    },
-    {
-     "date": "2026-12-16",
-     "lat": 35.392,
-     "lon": 14.926,
-     "etalement": 40.9
-    },
-    {
-     "date": "2026-12-17",
-     "lat": 35.327,
-     "lon": 14.831,
-     "etalement": 45.7
-    },
-    {
-     "date": "2026-12-18",
-     "lat": 35.353,
-     "lon": 14.832,
-     "etalement": 47.2
-    },
-    {
-     "date": "2026-12-19",
-     "lat": 35.422,
-     "lon": 14.951,
-     "etalement": 45.9
-    },
-    {
-     "date": "2026-12-20",
-     "lat": 35.533,
-     "lon": 15.028,
-     "etalement": 43.0
-    },
-    {
-     "date": "2026-12-21",
-     "lat": 35.574,
-     "lon": 15.023,
-     "etalement": 43.4
-    },
-    {
-     "date": "2026-12-22",
-     "lat": 35.523,
-     "lon": 14.97,
-     "etalement": 44.1
-    },
-    {
-     "date": "2026-12-23",
-     "lat": 35.471,
-     "lon": 15.058,
-     "etalement": 53.9
-    },
-    {
-     "date": "2026-12-24",
-     "lat": 35.359,
-     "lon": 14.878,
-     "etalement": 55.3
-    },
-    {
-     "date": "2026-12-25",
-     "lat": 35.15,
-     "lon": 14.678,
-     "etalement": 56.3
-    },
-    {
-     "date": "2026-12-26",
-     "lat": 35.061,
-     "lon": 14.578,
-     "etalement": 26.3
-    },
-    {
-     "date": "2026-12-27",
-     "lat": 34.835,
-     "lon": 14.749,
-     "etalement": 34.5
-    },
-    {
-     "date": "2026-12-28",
-     "lat": 34.596,
-     "lon": 14.895,
-     "etalement": 40.9
-    },
-    {
-     "date": "2026-12-29",
-     "lat": 34.352,
-     "lon": 15.098,
-     "etalement": 49.5
+     "date": "2026-12-30",
+     "lat": 37.008,
+     "lon": 10.829,
+     "etalement": 2.3
     }
    ],
    "prevision": [
     {
-     "date": "2026-12-29",
-     "lat": 34.259,
-     "lon": 15.153,
-     "etalement": 54.6
-    },
-    {
      "date": "2026-12-30",
-     "lat": 33.988,
-     "lon": 15.291,
-     "etalement": 69.8
-    },
-    {
-     "date": "2026-12-31",
-     "lat": 33.711,
-     "lon": 15.34,
-     "etalement": 84.1
-    },
-    {
-     "date": "2027-01-01",
-     "lat": 33.489,
-     "lon": 15.204,
-     "etalement": 93.8
-    },
-    {
-     "date": "2027-01-02",
-     "lat": 33.405,
-     "lon": 15.32,
-     "etalement": 93.1
-    },
-    {
-     "date": "2027-01-03",
-     "lat": 33.567,
-     "lon": 15.412,
-     "etalement": 93.2
-    },
-    {
-     "date": "2027-01-04",
-     "lat": 33.952,
-     "lon": 15.314,
-     "etalement": 106.7
-    },
-    {
-     "date": "2027-01-05",
-     "lat": 34.036,
-     "lon": 15.244,
-     "etalement": 114.3
+     "lat": 36.987,
+     "lon": 10.822,
+     "etalement": 0.0
     }
    ]
   }
@@ -282,6 +150,12 @@
    "nom": "Zone n°16 · méduses nomades repérées en pleine mer le 17/12",
    "fin": "2026-12-21",
    "raison": "arrivé à la côte ou sorti de la zone (en pleine mer)"
+  },
+  {
+   "id": 15,
+   "nom": "Zone n°15 · méduses chou-fleur repérées près de Malte le 09/12",
+   "fin": "2026-12-30",
+   "raison": "trop dispersé : on ne peut plus dire où il est"
   }
  ],
  "carnet": {
