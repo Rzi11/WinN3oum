@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:45:25Z",
+ "generated": "2027-01-02T10:46:38Z",
  "version": "v0.8",
  "horizon_jours": 8,
  "actifs": [
@@ -10,21 +10,21 @@
    "ne": "2026-12-27",
    "vu_pres": "près de Kélibia",
    "source": "iNaturalist",
-   "age_jours": 4,
-   "force": 0.621,
+   "age_jours": 5,
+   "force": 0.586,
    "confirmations": 0,
    "contradictions": 0,
    "dernier_vu": "2026-12-27",
    "position": {
-    "lat": 36.173,
-    "lon": 11.74,
-    "lieu": "au large de Pantelleria"
+    "lat": 35.965,
+    "lon": 12.064,
+    "lieu": "au large de Lampedusa"
    },
-   "etalement_km": 43.0,
-   "distance_djerba_km": 275,
-   "tendance": "stable",
-   "cap": "eloigne",
-   "message": "S'éloigne de Djerba (direction : en pleine mer).",
+   "etalement_km": 59.0,
+   "distance_djerba_km": 263,
+   "tendance": "se rapproche",
+   "cap": "rapproche",
+   "message": "Se dirige vers Djerba, sans arriver sur nos plages dans les simulations à 8 jours.",
    "arrivees": [],
    "trace": [
     {
@@ -56,56 +56,144 @@
      "lat": 36.173,
      "lon": 11.74,
      "etalement": 43.0
+    },
+    {
+     "date": "2027-01-02",
+     "lat": 35.965,
+     "lon": 12.064,
+     "etalement": 59.0
     }
    ],
    "prevision": [
     {
-     "date": "2027-01-01",
-     "lat": 36.078,
-     "lon": 11.874,
-     "etalement": 49.4
-    },
-    {
      "date": "2027-01-02",
-     "lat": 35.894,
-     "lon": 12.195,
-     "etalement": 63.2
+     "lat": 35.928,
+     "lon": 12.211,
+     "etalement": 65.9
     },
     {
      "date": "2027-01-03",
-     "lat": 35.957,
-     "lon": 12.651,
-     "etalement": 79.3
+     "lat": 35.958,
+     "lon": 12.635,
+     "etalement": 80.7
     },
     {
      "date": "2027-01-04",
-     "lat": 35.654,
-     "lon": 13.129,
-     "etalement": 86.6
+     "lat": 35.659,
+     "lon": 13.045,
+     "etalement": 90.8
     },
     {
      "date": "2027-01-05",
-     "lat": 35.322,
-     "lon": 13.314,
-     "etalement": 88.0
+     "lat": 35.354,
+     "lon": 13.161,
+     "etalement": 96.6
     },
     {
      "date": "2027-01-06",
-     "lat": 35.016,
-     "lon": 13.549,
-     "etalement": 97.5
+     "lat": 35.026,
+     "lon": 13.301,
+     "etalement": 112.4
     },
     {
      "date": "2027-01-07",
-     "lat": 34.794,
-     "lon": 13.698,
-     "etalement": 113.8
+     "lat": 34.828,
+     "lon": 13.448,
+     "etalement": 128.4
     },
     {
      "date": "2027-01-08",
-     "lat": 34.675,
-     "lon": 13.857,
-     "etalement": 130.1
+     "lat": 34.684,
+     "lon": 13.631,
+     "etalement": 146.9
+    },
+    {
+     "date": "2027-01-09",
+     "lat": 34.676,
+     "lon": 13.649,
+     "etalement": 154.9
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "nom": "Zone n°19 · méduses chou-fleur repérées près d'Hammamet le 01/01",
+   "espece": "méduses chou-fleur",
+   "ne": "2027-01-01",
+   "vu_pres": "près d'Hammamet",
+   "source": "iNaturalist",
+   "age_jours": 0,
+   "force": 0.773,
+   "confirmations": 0,
+   "contradictions": 0,
+   "dernier_vu": "2027-01-01",
+   "position": {
+    "lat": 36.279,
+    "lon": 10.63,
+    "lieu": "près d'Hammamet"
+   },
+   "etalement_km": 3.6,
+   "distance_djerba_km": 277,
+   "tendance": "nouveau",
+   "cap": "rapproche",
+   "message": "Se dirige vers Djerba, sans arriver sur nos plages dans les simulations à 8 jours.",
+   "arrivees": [],
+   "trace": [
+    {
+     "date": "2027-01-02",
+     "lat": 36.279,
+     "lon": 10.63,
+     "etalement": 3.6
+    }
+   ],
+   "prevision": [
+    {
+     "date": "2027-01-02",
+     "lat": 36.286,
+     "lon": 10.652,
+     "etalement": 4.2
+    },
+    {
+     "date": "2027-01-03",
+     "lat": 36.318,
+     "lon": 10.761,
+     "etalement": 8.9
+    },
+    {
+     "date": "2027-01-04",
+     "lat": 36.217,
+     "lon": 10.998,
+     "etalement": 19.9
+    },
+    {
+     "date": "2027-01-05",
+     "lat": 35.966,
+     "lon": 11.156,
+     "etalement": 28.4
+    },
+    {
+     "date": "2027-01-06",
+     "lat": 35.725,
+     "lon": 11.277,
+     "etalement": 35.3
+    },
+    {
+     "date": "2027-01-07",
+     "lat": 35.539,
+     "lon": 11.381,
+     "etalement": 41.6
+    },
+    {
+     "date": "2027-01-08",
+     "lat": 35.476,
+     "lon": 11.475,
+     "etalement": 42.7
+    },
+    {
+     "date": "2027-01-09",
+     "lat": 35.412,
+     "lon": 11.632,
+     "etalement": 47.0
     }
    ]
   }
